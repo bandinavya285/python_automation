@@ -1,0 +1,21 @@
+2026-05-26 21:22:42,915 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:22:42,916 - INFO - Moved 'temp_log.tmp' to 'Others/'
+2026-05-26 21:22:42,916 - INFO - Moved 'vacation.png' to 'Images/'
+2026-05-26 21:22:42,917 - INFO - Moved 'pic1.jpg' to 'Images/'
+2026-05-26 21:22:42,917 - INFO - Moved 'assignments.docx' to 'Documents/'
+2026-05-26 21:22:42,917 - INFO - Moved 'notes.txt' to 'Documents/'
+2026-05-26 21:22:42,917 - INFO - Moved 'trash.tmp' to 'Others/'
+2026-05-26 21:22:46,176 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:22:50,787 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:23:02,812 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:23:08,558 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:23:13,272 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:24:55,698 - INFO - Started renaming operation in: /home/student/Desktop/automationlab with prefix 'summer_trip'
+2026-05-26 21:28:49,469 - INFO - Started renaming operation in: /home/student/Desktop/automationlab with prefix '/home/student/Desktop/automationlab/Images'
+2026-05-26 21:29:05,798 - INFO - Started renaming operation in: /home/student/Desktop/automationlab with prefix 'summer_trip'
+2026-05-26 21:32:09,025 - INFO - Started sorting operation in: /home/student/Desktop/automationlab
+2026-05-26 21:32:44,679 - INFO - Started renaming operation in: /home/student/Desktop/automationlab with prefix 'lab_assignment'
+2026-05-26 21:38:22,559 - INFO - Started renaming operation in: /home/student/Desktop/automationlab with prefix 'project_task'
+2026-05-26 21:44:21,519 - INFO - Started renaming operation in: /home/student/Desktop/automationlab/Images with prefix 'summer_trip'
+2026-05-26 21:44:21,533 - INFO - Renamed 'pic1.jpg' to 'summer_trip_001.jpg'
+2026-05-26 21:44:21,541 - INFO - Renamed 'vacation.png' to 'summer_trip_002.png'

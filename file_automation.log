@@ -1,0 +1,6 @@
+2026-05-26 21:02:38,326 - INFO - Started organizing: /home/student/Desktop/messy test
+2026-05-26 21:02:38,327 - INFO - Created folder: /home/student/Desktop/messy test/Documents
+2026-05-26 21:02:38,327 - INFO - Moved 'doc.pdf' to 'Documents/'
+2026-05-26 21:02:38,327 - INFO - Moved 'test1.txt' to 'Documents/'
+2026-05-26 21:02:38,328 - INFO - Created folder: /home/student/Desktop/messy test/Images
+2026-05-26 21:02:38,328 - INFO - Moved 'image.jpg' to 'Images/'
